@@ -26,12 +26,10 @@ The first page contains a master set of all compiled postings. The subsequent sh
 
 Until the story was published in The Globe and Mail, Meta took no action to take down posts and put an end to the Facebook campaign. The investigation highlights problematic red flags and conflicts of interest that could potentially explain the lenient approach. Among these, Meta appointing a former Ethiopian government official as its policy manager for East Africa, and this same individual overseeing the signing of a vague partnership agreement between Meta and the same Ethiopian Ministry of Labour and Skills. Meta would not directly respond to questions on whether their partnership with the Ministry enabled it to weaponize Facebook to initiative a campaign that led to human trafficking of Ethiopian women.
 
-# Recognition
-The body of investigative work published in The Globe and Mail newspaper was longlisted at the 2024 One World Media Journalism Awards in the Refugee Reporting category (https://oneworldmedia.org.uk/awards/longlist-2024/).
-
 For any issues or questions related to the data: zechariaszelalem@proton.me.
 
-
+# Recognition
+The body of investigative work published in The Globe and Mail newspaper was longlisted at the 2024 One World Media Journalism Awards in the Refugee Reporting category (https://oneworldmedia.org.uk/awards/longlist-2024/).
 
 # Citation
 If you use this dataset in your research, reporting, or analysis, please credit the author and publisher: 
